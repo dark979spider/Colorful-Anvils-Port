@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "colorfulanvils",
+  "version": "${version}",
+  "name": "Colorful Anvils",
+  "description": "Use & formatting codes, hex colors, gradients and lore when renaming items in an anvil.",
+  "authors": [
+    "rogi27",
+    "ported by community"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/colorfulanvils",
+    "sources": "https://github.com/rogi27/ColorfulAnvils"
+  },
+  "license": "MIT",
+  "icon": "assets/colorfulanvils/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.rogi27.colorfulanvils.ColorfulAnvils"
+    ]
+  },
+  "mixins": [
+    "colorfulanvils.mixins.json"
+  ],
+  "accessWidener": "colorfulanvils.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=26.1 <26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "placeholder-api": "*"
+  }
+}
